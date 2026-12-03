@@ -1,0 +1,11 @@
+cancer_type,new_cases_number,new_cases_rank,new_case_percent,Deaths Number,death_rank,death_percentage,per100k_5yr_prevalence
+Breast,178361,1,13.5,90408,1,10.6,69.28
+"Lip, oral cavity",135929,2,10.3,75290,3,8.8,21.77
+Cervix uteri,123907,3,9.4,77348,2,9.1,42.82
+Lung,72510,4,5.5,66279,4,7.8,5.86
+Oesophagus,63180,5,4.8,58342,5,6.9,4.97
+Stomach,60222,6,4.5,53253,6,6.3,5.89
+Leukaemia,48419,7,3.7,35392,7,4.2,9.24
+Ovary,45701,8,3.5,32077,9,3.8,15.65
+Non-Hodgkin lymphoma,35828,9,2.7,20390,12,2.4,6.4
+Liver,34743,10,2.6,33793,8,4,2.8
